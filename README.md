@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | today | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 23 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 19 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | yesterday | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 24 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 20 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,22 +142,22 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)**: 1 merged pull request, latest 2026-11-30
+  - targets: mark nrf52840-s140v6-uf2 as inheritable-only ([#6734](https://github.com/tinygo-org/tinygo/pull/6734), merged 2026-11-30)
+- **[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)**: 1 merged pull request, latest 2026-11-29
+  - fix(quantum_systems): validate transmon_lattice qudit count type ([#401](https://github.com/NVIDIA/cudaq-pulse/pull/401), merged 2026-11-29)
+- **[FactoryGameFan/FactorioTools](https://github.com/FactoryGameFan/FactorioTools)**: 1 merged pull request, latest 2026-11-29
+  - ci(vue): enforce eslint and prettier checks in build-vue ([#220](https://github.com/FactoryGameFan/FactorioTools/pull/220), merged 2026-11-29)
+- **[desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)**: 1 merged pull request, latest 2026-11-29
+  - fix(pretty-print): label snake_case is_error results as errors ([#3807](https://github.com/desplega-ai/agent-swarm/pull/3807), merged 2026-11-29)
+- **[elmohq/elmo](https://github.com/elmohq/elmo)**: 1 merged pull request, latest 2026-11-29
+  - fix: remove unused symbols flagged by noUnusedVariables ([#1284](https://github.com/elmohq/elmo/pull/1284), merged 2026-11-29)
 - **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)**: 1 merged pull request, latest 2026-11-27
   - fix(detect): flag Quasar and Element Plus images without alt ([#256](https://github.com/erkamyaman/unslop-anything/pull/256), merged 2026-11-27)
 - **[coherera/quelor](https://github.com/coherera/quelor)**: 1 merged pull request, latest 2026-11-27
   - classify: add Docker Hub pull rate limit classifier ([#72](https://github.com/coherera/quelor/pull/72), merged 2026-11-27)
 - **[getsentry/sentry-dotnet](https://github.com/getsentry/sentry-dotnet)**: 1 merged pull request, latest 2026-11-26
   - fix(profiling): link Android troubleshooting docs from build error ([#6025](https://github.com/getsentry/sentry-dotnet/pull/6025), merged 2026-11-26)
-- **[viktorstrate/mactrix](https://github.com/viktorstrate/mactrix)**: 1 merged pull request, latest 2026-11-26
-  - fix(tui): enable create room when a window is focused ([#146](https://github.com/viktorstrate/mactrix/pull/146), merged 2026-11-26)
-- **[ClickHouse/loom](https://github.com/ClickHouse/loom)**: 1 merged pull request, latest 2026-11-26
-  - fix(hooks): keep error text on failure events ([#1499](https://github.com/ClickHouse/loom/pull/1499), merged 2026-11-26)
-- **[pyrite-wiki/pyrite](https://github.com/pyrite-wiki/pyrite)**: 1 merged pull request, latest 2026-11-25
-  - fix(search): drop stop words from keyword fallback ([#1882](https://github.com/pyrite-wiki/pyrite/pull/1882), merged 2026-11-25)
-- **[CurvineIO/curvine](https://github.com/CurvineIO/curvine)**: 1 merged pull request, latest 2026-11-25
-  - fix(python-sdk): accept fsspec mode in CurvineFileSystem.open (#2317) ([#2547](https://github.com/CurvineIO/curvine/pull/2547), merged 2026-11-25)
-- **[Kolgrim33/broom](https://github.com/Kolgrim33/broom)**: 1 merged pull request, latest 2026-11-24
-  - feat(ecosystems): add marker-verified Bazel artifact rules ([#6](https://github.com/Kolgrim33/broom/pull/6), merged 2026-11-24)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 931 |
-| Commits, last 12 months | 368 |
-| Pull requests opened, last 12 months | 223 |
+| Contributions, last 12 months | 946 |
+| Commits, last 12 months | 374 |
+| Pull requests opened, last 12 months | 232 |
 | Private contributions, last 12 months | 225 |
-| Merged pull requests authored, all time | 153 in 53 repositories |
-| Merged upstream, all time | 66 in 44 repositories |
+| Merged pull requests authored, all time | 159 in 58 repositories |
+| Merged upstream, all time | 71 in 49 repositories |
 
-_Refreshed 2026-11-29 from the GitHub API._
+_Refreshed 2026-11-30 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
