@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | yesterday | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 24 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 20 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 2 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 25 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 21 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,14 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)**: 1 merged pull request, latest 2026-11-30
+  - test: cover touch input for the Blocks pad and Dino buttons ([#233](https://github.com/erkamyaman/rea-games/pull/233), merged 2026-11-30)
+- **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)**: 1 merged pull request, latest 2026-11-30
+  - fix(detect): flag CSS dots and arbitrary Tailwind sizes ([#386](https://github.com/erkamyaman/unslop-anything/pull/386), merged 2026-11-30)
+- **[flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)**: 1 merged pull request, latest 2026-11-30
+  - fix(cli): treat lowercase error lines as exporter input errors ([#136](https://github.com/flisk-sh/flisk-cli/pull/136), merged 2026-11-30)
+- **[chaoss/CollectOSS](https://github.com/chaoss/CollectOSS)**: 1 merged pull request, latest 2026-11-30
+  - docs: document timezone settings for production CLI output ([#589](https://github.com/chaoss/CollectOSS/pull/589), merged 2026-11-30)
 - **[tinygo-org/tinygo](https://github.com/tinygo-org/tinygo)**: 1 merged pull request, latest 2026-11-30
   - targets: mark nrf52840-s140v6-uf2 as inheritable-only ([#6734](https://github.com/tinygo-org/tinygo/pull/6734), merged 2026-11-30)
 - **[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)**: 1 merged pull request, latest 2026-11-29
@@ -150,14 +158,6 @@ after reproducing the failure.
   - ci(vue): enforce eslint and prettier checks in build-vue ([#220](https://github.com/FactoryGameFan/FactorioTools/pull/220), merged 2026-11-29)
 - **[desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)**: 1 merged pull request, latest 2026-11-29
   - fix(pretty-print): label snake_case is_error results as errors ([#3807](https://github.com/desplega-ai/agent-swarm/pull/3807), merged 2026-11-29)
-- **[elmohq/elmo](https://github.com/elmohq/elmo)**: 1 merged pull request, latest 2026-11-29
-  - fix: remove unused symbols flagged by noUnusedVariables ([#1284](https://github.com/elmohq/elmo/pull/1284), merged 2026-11-29)
-- **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)**: 1 merged pull request, latest 2026-11-27
-  - fix(detect): flag Quasar and Element Plus images without alt ([#256](https://github.com/erkamyaman/unslop-anything/pull/256), merged 2026-11-27)
-- **[coherera/quelor](https://github.com/coherera/quelor)**: 1 merged pull request, latest 2026-11-27
-  - classify: add Docker Hub pull rate limit classifier ([#72](https://github.com/coherera/quelor/pull/72), merged 2026-11-27)
-- **[getsentry/sentry-dotnet](https://github.com/getsentry/sentry-dotnet)**: 1 merged pull request, latest 2026-11-26
-  - fix(profiling): link Android troubleshooting docs from build error ([#6025](https://github.com/getsentry/sentry-dotnet/pull/6025), merged 2026-11-26)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 946 |
-| Commits, last 12 months | 374 |
-| Pull requests opened, last 12 months | 232 |
-| Private contributions, last 12 months | 225 |
-| Merged pull requests authored, all time | 159 in 58 repositories |
-| Merged upstream, all time | 71 in 49 repositories |
+| Contributions, last 12 months | 938 |
+| Commits, last 12 months | 379 |
+| Pull requests opened, last 12 months | 235 |
+| Private contributions, last 12 months | 209 |
+| Merged pull requests authored, all time | 163 in 61 repositories |
+| Merged upstream, all time | 75 in 52 repositories |
 
-_Refreshed 2026-11-30 from the GitHub API._
+_Refreshed 2026-12-01 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
