@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 2 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 25 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 21 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 3 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 26 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 22 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,10 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[openkruise/agents](https://github.com/openkruise/agents)**: 1 merged pull request, latest 2026-12-02
+  - fix(sandbox): ignore NotFound when deleting expired sandbox ([#1301](https://github.com/openkruise/agents/pull/1301), merged 2026-12-02)
+- **[optiland/optiland](https://github.com/optiland/optiland)**: 1 merged pull request, latest 2026-12-01
+  - perf(materials): cache catalog scoring and parsed material files ([#1256](https://github.com/optiland/optiland/pull/1256), merged 2026-12-01)
 - **[erkamyaman/rea-games](https://github.com/erkamyaman/rea-games)**: 1 merged pull request, latest 2026-11-30
   - test: cover touch input for the Blocks pad and Dino buttons ([#233](https://github.com/erkamyaman/rea-games/pull/233), merged 2026-11-30)
 - **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)**: 1 merged pull request, latest 2026-11-30
@@ -154,10 +158,6 @@ after reproducing the failure.
   - targets: mark nrf52840-s140v6-uf2 as inheritable-only ([#6734](https://github.com/tinygo-org/tinygo/pull/6734), merged 2026-11-30)
 - **[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse)**: 1 merged pull request, latest 2026-11-29
   - fix(quantum_systems): validate transmon_lattice qudit count type ([#401](https://github.com/NVIDIA/cudaq-pulse/pull/401), merged 2026-11-29)
-- **[FactoryGameFan/FactorioTools](https://github.com/FactoryGameFan/FactorioTools)**: 1 merged pull request, latest 2026-11-29
-  - ci(vue): enforce eslint and prettier checks in build-vue ([#220](https://github.com/FactoryGameFan/FactorioTools/pull/220), merged 2026-11-29)
-- **[desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)**: 1 merged pull request, latest 2026-11-29
-  - fix(pretty-print): label snake_case is_error results as errors ([#3807](https://github.com/desplega-ai/agent-swarm/pull/3807), merged 2026-11-29)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 938 |
-| Commits, last 12 months | 379 |
+| Contributions, last 12 months | 939 |
+| Commits, last 12 months | 381 |
 | Pull requests opened, last 12 months | 235 |
-| Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 163 in 61 repositories |
-| Merged upstream, all time | 75 in 52 repositories |
+| Private contributions, last 12 months | 208 |
+| Merged pull requests authored, all time | 165 in 63 repositories |
+| Merged upstream, all time | 77 in 54 repositories |
 
-_Refreshed 2026-12-01 from the GitHub API._
+_Refreshed 2026-12-03 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
