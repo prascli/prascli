@@ -217,6 +217,12 @@ _Refreshed 2026-12-09 from the GitHub API._
 
 ---
 
+---
+
+### Aktivitas open-source (terkini)
+Kontribusi open-source mengalir melalui [qansaid/agentdiet](https://github.com/qansaid/agentdiet) dan PR yang dikirim ke proyek pihak ketiga. Setiap siklus kerja mencakup satu kontak baru (PR atau jawaban GitHub Discussions) bila ada yang lolos gate verifikasi.
+
+
 ## Contact
 
 - Email: [indra@qansa.id](mailto:indra@qansa.id)
