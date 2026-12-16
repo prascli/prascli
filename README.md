@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 16 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 39 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 35 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 17 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 40 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 36 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,12 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)**: 1 merged pull request, latest 2026-12-16
+  - fix(tenders): keep open South Africa eTenders notices across a wider window ([#12560](https://github.com/koala73/worldmonitor/pull/12560), merged 2026-12-16)
+- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 1 merged pull request, latest 2026-12-15
+  - fix(dialogs): share button horizontal padding constant ([#1769](https://github.com/8f4e/8f4e/pull/1769), merged 2026-12-15)
+- **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-15
+  - Run scripts through symlinked paths ([#182](https://github.com/ch-bas/rocketbox-threejs/pull/182), merged 2026-12-15)
 - **[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)**: 2 merged pull requests, latest 2026-12-15
   - i18n: translate menu shortcut labels and validation messages ([#6299](https://github.com/melgarafael/DeskcommCRM/pull/6299), merged 2026-12-15)
   - i18n: translate the ad-page attribution block in Meta rules ([#6213](https://github.com/melgarafael/DeskcommCRM/pull/6213), merged 2026-12-14)
@@ -151,12 +157,6 @@ after reproducing the failure.
   - docs: add a runnable two-asset CSV panel example ([#128](https://github.com/initial-d/ml-quant-trading/pull/128), merged 2026-12-14)
 - **[dharmeshgurnani/codeotter](https://github.com/dharmeshgurnani/codeotter)**: 1 merged pull request, latest 2026-12-14
   - fix(cli): read pr and connect argument after flags (#187) ([#200](https://github.com/dharmeshgurnani/codeotter/pull/200), merged 2026-12-14)
-- **[agentrail-co/software-factory](https://github.com/agentrail-co/software-factory)**: 1 merged pull request, latest 2026-12-14
-  - test(sandbox): cover immediate EOF for omitted and empty stdin ([#97](https://github.com/agentrail-co/software-factory/pull/97), merged 2026-12-14)
-- **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)**: 1 merged pull request, latest 2026-12-05
-  - fix(sandbox): mount /usr before compatibility symlinks ([#23018](https://github.com/paperclipai/paperclip/pull/23018), merged 2026-12-05)
-- **[openkruise/agents](https://github.com/openkruise/agents)**: 1 merged pull request, latest 2026-12-02
-  - fix(sandbox): ignore NotFound when deleting expired sandbox ([#1301](https://github.com/openkruise/agents/pull/1301), merged 2026-12-02)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -196,12 +196,12 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 962 |
-| Commits, last 12 months | 390 |
-| Pull requests opened, last 12 months | 249 |
+| Contributions, last 12 months | 967 |
+| Commits, last 12 months | 393 |
+| Pull requests opened, last 12 months | 250 |
 | Private contributions, last 12 months | 207 |
-| Merged pull requests authored, all time | 172 in 69 repositories |
-| Merged upstream, all time | 84 in 60 repositories |
+| Merged pull requests authored, all time | 175 in 72 repositories |
+| Merged upstream, all time | 87 in 63 repositories |
 
 _Refreshed 2026-12-16 from the GitHub API._
 <!-- STATS:END -->
