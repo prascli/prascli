@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 18 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 41 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 37 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 19 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 42 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 38 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,10 +142,11 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 2 merged pull requests, latest 2026-12-17
+  - fix(remove-memory-connections): handle defaults on continuation lines ([#1770](https://github.com/8f4e/8f4e/pull/1770), merged 2026-12-17)
+  - fix(dialogs): share button horizontal padding constant ([#1769](https://github.com/8f4e/8f4e/pull/1769), merged 2026-12-15)
 - **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)**: 1 merged pull request, latest 2026-12-16
   - fix(tenders): keep open South Africa eTenders notices across a wider window ([#12560](https://github.com/koala73/worldmonitor/pull/12560), merged 2026-12-16)
-- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 1 merged pull request, latest 2026-12-15
-  - fix(dialogs): share button horizontal padding constant ([#1769](https://github.com/8f4e/8f4e/pull/1769), merged 2026-12-15)
 - **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-15
   - Run scripts through symlinked paths ([#182](https://github.com/ch-bas/rocketbox-threejs/pull/182), merged 2026-12-15)
 - **[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)**: 2 merged pull requests, latest 2026-12-15
@@ -155,8 +156,6 @@ after reproducing the failure.
   - Pin trailing-whitespace and boundary-region behavior in diff-spans ([#605](https://github.com/conorbronsdon/avoid-ai-writing/pull/605), merged 2026-12-15)
 - **[initial-d/ml-quant-trading](https://github.com/initial-d/ml-quant-trading)**: 1 merged pull request, latest 2026-12-14
   - docs: add a runnable two-asset CSV panel example ([#128](https://github.com/initial-d/ml-quant-trading/pull/128), merged 2026-12-14)
-- **[dharmeshgurnani/codeotter](https://github.com/dharmeshgurnani/codeotter)**: 1 merged pull request, latest 2026-12-14
-  - fix(cli): read pr and connect argument after flags (#187) ([#200](https://github.com/dharmeshgurnani/codeotter/pull/200), merged 2026-12-14)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -196,14 +195,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 968 |
-| Commits, last 12 months | 393 |
-| Pull requests opened, last 12 months | 251 |
+| Contributions, last 12 months | 974 |
+| Commits, last 12 months | 398 |
+| Pull requests opened, last 12 months | 252 |
 | Private contributions, last 12 months | 207 |
-| Merged pull requests authored, all time | 175 in 72 repositories |
-| Merged upstream, all time | 87 in 63 repositories |
+| Merged pull requests authored, all time | 176 in 72 repositories |
+| Merged upstream, all time | 88 in 63 repositories |
 
-_Refreshed 2026-12-17 from the GitHub API._
+_Refreshed 2026-12-18 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
