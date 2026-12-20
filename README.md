@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 20 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 43 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 38 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 21 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 44 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 39 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,12 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[prateekkumbar4546/grok-desk](https://github.com/prateekkumbar4546/grok-desk)**: 1 merged pull request, latest 2026-12-20
+  - test(desk): cover bearish Charts overriding a bullish Scout signal ([#3](https://github.com/prateekkumbar4546/grok-desk/pull/3), merged 2026-12-20)
+- **[rishav-raj-genx/Mind-Craft](https://github.com/rishav-raj-genx/Mind-Craft)**: 1 merged pull request, latest 2026-12-19
+  - fix(chat): show session banners for uppercase Prisma statuses ([#49](https://github.com/rishav-raj-genx/Mind-Craft/pull/49), merged 2026-12-19)
+- **[d-kavinraja/revora](https://github.com/d-kavinraja/revora)**: 1 merged pull request, latest 2026-12-19
+  - fix(usage): return 400 for malformed budget IDs ([#113](https://github.com/d-kavinraja/revora/pull/113), merged 2026-12-19)
 - **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 2 merged pull requests, latest 2026-12-17
   - fix(remove-memory-connections): handle defaults on continuation lines ([#1770](https://github.com/8f4e/8f4e/pull/1770), merged 2026-12-17)
   - fix(dialogs): share button horizontal padding constant ([#1769](https://github.com/8f4e/8f4e/pull/1769), merged 2026-12-15)
@@ -149,13 +155,8 @@ after reproducing the failure.
   - fix(tenders): keep open South Africa eTenders notices across a wider window ([#12560](https://github.com/koala73/worldmonitor/pull/12560), merged 2026-12-16)
 - **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-15
   - Run scripts through symlinked paths ([#182](https://github.com/ch-bas/rocketbox-threejs/pull/182), merged 2026-12-15)
-- **[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)**: 2 merged pull requests, latest 2026-12-15
+- **[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)**: 1 merged pull request, latest 2026-12-15
   - i18n: translate menu shortcut labels and validation messages ([#6299](https://github.com/melgarafael/DeskcommCRM/pull/6299), merged 2026-12-15)
-  - i18n: translate the ad-page attribution block in Meta rules ([#6213](https://github.com/melgarafael/DeskcommCRM/pull/6213), merged 2026-12-14)
-- **[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)**: 1 merged pull request, latest 2026-12-15
-  - Pin trailing-whitespace and boundary-region behavior in diff-spans ([#605](https://github.com/conorbronsdon/avoid-ai-writing/pull/605), merged 2026-12-15)
-- **[initial-d/ml-quant-trading](https://github.com/initial-d/ml-quant-trading)**: 1 merged pull request, latest 2026-12-14
-  - docs: add a runnable two-asset CSV panel example ([#128](https://github.com/initial-d/ml-quant-trading/pull/128), merged 2026-12-14)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -195,14 +196,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 975 |
-| Commits, last 12 months | 398 |
-| Pull requests opened, last 12 months | 252 |
+| Contributions, last 12 months | 987 |
+| Commits, last 12 months | 406 |
+| Pull requests opened, last 12 months | 255 |
 | Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 176 in 72 repositories |
-| Merged upstream, all time | 88 in 63 repositories |
+| Merged pull requests authored, all time | 179 in 75 repositories |
+| Merged upstream, all time | 91 in 66 repositories |
 
-_Refreshed 2026-12-19 from the GitHub API._
+_Refreshed 2026-12-20 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
