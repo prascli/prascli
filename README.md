@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 21 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 44 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 39 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 22 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 45 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 41 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,21 +142,22 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[ElDShell/static-malware-analyzer](https://github.com/ElDShell/static-malware-analyzer)**: 1 merged pull request, latest 2026-12-20
+  - fix(ioc): detect PowerShell commands using powershell.exe ([#18](https://github.com/ElDShell/static-malware-analyzer/pull/18), merged 2026-12-20)
+- **[NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick)**: 1 merged pull request, latest 2026-12-20
+  - fix(cli): pass --base to git diff without a shell ([#52](https://github.com/NitpickCode/Nitpick/pull/52), merged 2026-12-20)
+- **[valmisson/svelte-scrolling](https://github.com/valmisson/svelte-scrolling)**: 1 merged pull request, latest 2026-12-20
+  - fix(functions): pass element to scrollElement hooks ([#54](https://github.com/valmisson/svelte-scrolling/pull/54), merged 2026-12-20)
+- **[mirabase/mirabase](https://github.com/mirabase/mirabase)**: 1 merged pull request, latest 2026-12-20
+  - fix(sdk): point generated headers at an existing codegen script ([#298](https://github.com/mirabase/mirabase/pull/298), merged 2026-12-20)
 - **[prateekkumbar4546/grok-desk](https://github.com/prateekkumbar4546/grok-desk)**: 1 merged pull request, latest 2026-12-20
   - test(desk): cover bearish Charts overriding a bullish Scout signal ([#3](https://github.com/prateekkumbar4546/grok-desk/pull/3), merged 2026-12-20)
 - **[rishav-raj-genx/Mind-Craft](https://github.com/rishav-raj-genx/Mind-Craft)**: 1 merged pull request, latest 2026-12-19
   - fix(chat): show session banners for uppercase Prisma statuses ([#49](https://github.com/rishav-raj-genx/Mind-Craft/pull/49), merged 2026-12-19)
 - **[d-kavinraja/revora](https://github.com/d-kavinraja/revora)**: 1 merged pull request, latest 2026-12-19
   - fix(usage): return 400 for malformed budget IDs ([#113](https://github.com/d-kavinraja/revora/pull/113), merged 2026-12-19)
-- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 2 merged pull requests, latest 2026-12-17
+- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 1 merged pull request, latest 2026-12-17
   - fix(remove-memory-connections): handle defaults on continuation lines ([#1770](https://github.com/8f4e/8f4e/pull/1770), merged 2026-12-17)
-  - fix(dialogs): share button horizontal padding constant ([#1769](https://github.com/8f4e/8f4e/pull/1769), merged 2026-12-15)
-- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)**: 1 merged pull request, latest 2026-12-16
-  - fix(tenders): keep open South Africa eTenders notices across a wider window ([#12560](https://github.com/koala73/worldmonitor/pull/12560), merged 2026-12-16)
-- **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-15
-  - Run scripts through symlinked paths ([#182](https://github.com/ch-bas/rocketbox-threejs/pull/182), merged 2026-12-15)
-- **[melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM)**: 1 merged pull request, latest 2026-12-15
-  - i18n: translate menu shortcut labels and validation messages ([#6299](https://github.com/melgarafael/DeskcommCRM/pull/6299), merged 2026-12-15)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -196,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 987 |
-| Commits, last 12 months | 406 |
-| Pull requests opened, last 12 months | 255 |
+| Contributions, last 12 months | 1,000 |
+| Commits, last 12 months | 411 |
+| Pull requests opened, last 12 months | 260 |
 | Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 179 in 75 repositories |
-| Merged upstream, all time | 91 in 66 repositories |
+| Merged pull requests authored, all time | 183 in 79 repositories |
+| Merged upstream, all time | 95 in 70 repositories |
 
-_Refreshed 2026-12-20 from the GitHub API._
+_Refreshed 2026-12-21 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
