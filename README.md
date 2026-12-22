@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 22 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 45 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 41 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 23 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 46 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 42 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,10 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-21
+  - fix(viewer): keep the Talk toggle label stable ([#316](https://github.com/ch-bas/rocketbox-threejs/pull/316), merged 2026-12-21)
+- **[Tuhin-SnapD/Traceveil](https://github.com/Tuhin-SnapD/Traceveil)**: 1 merged pull request, latest 2026-12-21
+  - fix(readers): load JSON records keyed by record_id ([#20](https://github.com/Tuhin-SnapD/Traceveil/pull/20), merged 2026-12-21)
 - **[ElDShell/static-malware-analyzer](https://github.com/ElDShell/static-malware-analyzer)**: 1 merged pull request, latest 2026-12-20
   - fix(ioc): detect PowerShell commands using powershell.exe ([#18](https://github.com/ElDShell/static-malware-analyzer/pull/18), merged 2026-12-20)
 - **[NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick)**: 1 merged pull request, latest 2026-12-20
@@ -154,10 +158,6 @@ after reproducing the failure.
   - test(desk): cover bearish Charts overriding a bullish Scout signal ([#3](https://github.com/prateekkumbar4546/grok-desk/pull/3), merged 2026-12-20)
 - **[rishav-raj-genx/Mind-Craft](https://github.com/rishav-raj-genx/Mind-Craft)**: 1 merged pull request, latest 2026-12-19
   - fix(chat): show session banners for uppercase Prisma statuses ([#49](https://github.com/rishav-raj-genx/Mind-Craft/pull/49), merged 2026-12-19)
-- **[d-kavinraja/revora](https://github.com/d-kavinraja/revora)**: 1 merged pull request, latest 2026-12-19
-  - fix(usage): return 400 for malformed budget IDs ([#113](https://github.com/d-kavinraja/revora/pull/113), merged 2026-12-19)
-- **[8f4e/8f4e](https://github.com/8f4e/8f4e)**: 1 merged pull request, latest 2026-12-17
-  - fix(remove-memory-connections): handle defaults on continuation lines ([#1770](https://github.com/8f4e/8f4e/pull/1770), merged 2026-12-17)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,000 |
-| Commits, last 12 months | 411 |
-| Pull requests opened, last 12 months | 260 |
+| Contributions, last 12 months | 1,011 |
+| Commits, last 12 months | 414 |
+| Pull requests opened, last 12 months | 267 |
 | Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 183 in 79 repositories |
-| Merged upstream, all time | 95 in 70 repositories |
+| Merged pull requests authored, all time | 185 in 80 repositories |
+| Merged upstream, all time | 97 in 71 repositories |
 
-_Refreshed 2026-12-21 from the GitHub API._
+_Refreshed 2026-12-22 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
