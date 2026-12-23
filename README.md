@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 23 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 46 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 42 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 24 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 47 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 43 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,6 +142,12 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[pyrite-wiki/pyrite](https://github.com/pyrite-wiki/pyrite)**: 1 merged pull request, latest 2026-12-23
+  - fix(storage): aggregate name and login in get_contributors grouped query ([#2694](https://github.com/pyrite-wiki/pyrite/pull/2694), merged 2026-12-23)
+- **[orridian/osel](https://github.com/orridian/osel)**: 1 merged pull request, latest 2026-12-23
+  - fix(compare): warn when both sides are the same run ([#109](https://github.com/orridian/osel/pull/109), merged 2026-12-23)
+- **[nazarli-shabnam/clevis](https://github.com/nazarli-shabnam/clevis)**: 1 merged pull request, latest 2026-12-22
+  - docs: add root npm ci to AGENTS.md setup and guardrail 5 ([#2112](https://github.com/nazarli-shabnam/clevis/pull/2112), merged 2026-12-22)
 - **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-21
   - fix(viewer): keep the Talk toggle label stable ([#316](https://github.com/ch-bas/rocketbox-threejs/pull/316), merged 2026-12-21)
 - **[Tuhin-SnapD/Traceveil](https://github.com/Tuhin-SnapD/Traceveil)**: 1 merged pull request, latest 2026-12-21
@@ -152,12 +158,6 @@ after reproducing the failure.
   - fix(cli): pass --base to git diff without a shell ([#52](https://github.com/NitpickCode/Nitpick/pull/52), merged 2026-12-20)
 - **[valmisson/svelte-scrolling](https://github.com/valmisson/svelte-scrolling)**: 1 merged pull request, latest 2026-12-20
   - fix(functions): pass element to scrollElement hooks ([#54](https://github.com/valmisson/svelte-scrolling/pull/54), merged 2026-12-20)
-- **[mirabase/mirabase](https://github.com/mirabase/mirabase)**: 1 merged pull request, latest 2026-12-20
-  - fix(sdk): point generated headers at an existing codegen script ([#298](https://github.com/mirabase/mirabase/pull/298), merged 2026-12-20)
-- **[prateekkumbar4546/grok-desk](https://github.com/prateekkumbar4546/grok-desk)**: 1 merged pull request, latest 2026-12-20
-  - test(desk): cover bearish Charts overriding a bullish Scout signal ([#3](https://github.com/prateekkumbar4546/grok-desk/pull/3), merged 2026-12-20)
-- **[rishav-raj-genx/Mind-Craft](https://github.com/rishav-raj-genx/Mind-Craft)**: 1 merged pull request, latest 2026-12-19
-  - fix(chat): show session banners for uppercase Prisma statuses ([#49](https://github.com/rishav-raj-genx/Mind-Craft/pull/49), merged 2026-12-19)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,011 |
-| Commits, last 12 months | 414 |
-| Pull requests opened, last 12 months | 267 |
+| Contributions, last 12 months | 1,020 |
+| Commits, last 12 months | 418 |
+| Pull requests opened, last 12 months | 271 |
 | Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 185 in 80 repositories |
-| Merged upstream, all time | 97 in 71 repositories |
+| Merged pull requests authored, all time | 188 in 82 repositories |
+| Merged upstream, all time | 100 in 73 repositories |
 
-_Refreshed 2026-12-22 from the GitHub API._
+_Refreshed 2026-12-23 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
