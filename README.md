@@ -108,9 +108,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 24 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 47 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 43 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 25 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 48 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 44 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -142,22 +142,22 @@ its installer, its HackerOne MCP integration and its documentation, each one mad
 after reproducing the failure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[draarivpatel-ui/prepdraw](https://github.com/draarivpatel-ui/prepdraw)**: 1 merged pull request, latest 2026-12-24
+  - fix(copy): use singular second for a one-second grace period ([#36](https://github.com/draarivpatel-ui/prepdraw/pull/36), merged 2026-12-24)
+- **[AnjalLLL/voxwire](https://github.com/AnjalLLL/voxwire)**: 1 merged pull request, latest 2026-12-23
+  - fix(api): reject non-positive limit and days query parameters ([#69](https://github.com/AnjalLLL/voxwire/pull/69), merged 2026-12-23)
+- **[omerdeb/nexguard](https://github.com/omerdeb/nexguard)**: 1 merged pull request, latest 2026-12-23
+  - fix(deploy): add --help and --dry-run to kur.sh ([#52](https://github.com/omerdeb/nexguard/pull/52), merged 2026-12-23)
+- **[betterlib/hono-feed](https://github.com/betterlib/hono-feed)**: 1 merged pull request, latest 2026-12-23
+  - feat(atom): emit optional source id and updated (RFC 4287 §4.2.11) ([#235](https://github.com/betterlib/hono-feed/pull/235), merged 2026-12-23)
+- **[d-kavinraja/openbridge](https://github.com/d-kavinraja/openbridge)**: 1 merged pull request, latest 2026-12-23
+  - fix(proxy): treat non-stream JSON error bodies as failed attempts ([#210](https://github.com/d-kavinraja/openbridge/pull/210), merged 2026-12-23)
 - **[pyrite-wiki/pyrite](https://github.com/pyrite-wiki/pyrite)**: 1 merged pull request, latest 2026-12-23
   - fix(storage): aggregate name and login in get_contributors grouped query ([#2694](https://github.com/pyrite-wiki/pyrite/pull/2694), merged 2026-12-23)
 - **[orridian/osel](https://github.com/orridian/osel)**: 1 merged pull request, latest 2026-12-23
   - fix(compare): warn when both sides are the same run ([#109](https://github.com/orridian/osel/pull/109), merged 2026-12-23)
 - **[nazarli-shabnam/clevis](https://github.com/nazarli-shabnam/clevis)**: 1 merged pull request, latest 2026-12-22
   - docs: add root npm ci to AGENTS.md setup and guardrail 5 ([#2112](https://github.com/nazarli-shabnam/clevis/pull/2112), merged 2026-12-22)
-- **[ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)**: 1 merged pull request, latest 2026-12-21
-  - fix(viewer): keep the Talk toggle label stable ([#316](https://github.com/ch-bas/rocketbox-threejs/pull/316), merged 2026-12-21)
-- **[Tuhin-SnapD/Traceveil](https://github.com/Tuhin-SnapD/Traceveil)**: 1 merged pull request, latest 2026-12-21
-  - fix(readers): load JSON records keyed by record_id ([#20](https://github.com/Tuhin-SnapD/Traceveil/pull/20), merged 2026-12-21)
-- **[ElDShell/static-malware-analyzer](https://github.com/ElDShell/static-malware-analyzer)**: 1 merged pull request, latest 2026-12-20
-  - fix(ioc): detect PowerShell commands using powershell.exe ([#18](https://github.com/ElDShell/static-malware-analyzer/pull/18), merged 2026-12-20)
-- **[NitpickCode/Nitpick](https://github.com/NitpickCode/Nitpick)**: 1 merged pull request, latest 2026-12-20
-  - fix(cli): pass --base to git diff without a shell ([#52](https://github.com/NitpickCode/Nitpick/pull/52), merged 2026-12-20)
-- **[valmisson/svelte-scrolling](https://github.com/valmisson/svelte-scrolling)**: 1 merged pull request, latest 2026-12-20
-  - fix(functions): pass element to scrollElement hooks ([#54](https://github.com/valmisson/svelte-scrolling/pull/54), merged 2026-12-20)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -197,14 +197,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,020 |
-| Commits, last 12 months | 418 |
-| Pull requests opened, last 12 months | 271 |
-| Private contributions, last 12 months | 209 |
-| Merged pull requests authored, all time | 188 in 82 repositories |
-| Merged upstream, all time | 100 in 73 repositories |
+| Contributions, last 12 months | 1,034 |
+| Commits, last 12 months | 424 |
+| Pull requests opened, last 12 months | 279 |
+| Private contributions, last 12 months | 208 |
+| Merged pull requests authored, all time | 193 in 87 repositories |
+| Merged upstream, all time | 105 in 78 repositories |
 
-_Refreshed 2026-12-23 from the GitHub API._
+_Refreshed 2026-12-24 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
