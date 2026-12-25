@@ -1,23 +1,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-v2.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-v2.svg">
-  <img src="assets/banner-dark-v2.svg" alt="Indra Prasetya, Senior Software Engineer, backend and platform engineering">
+  <img src="assets/banner-dark-v2.svg" alt="Indra Prasetya, Senior Software Engineer, AI infrastructure and cloud native engineering">
 </picture>
 
 # Indra Prasetya <img align="right" src="https://komarev.com/ghpvc/?username=prascli&style=flat-square&color=gray&label=views" alt="profile views">
 
-### Senior Software Engineer | Backend and Platform Engineering
+### Senior Software Engineer | AI Infrastructure & Cloud Native Engineering
 
-I am a software engineer working on backend and platform systems. I have been
-building software professionally since 2012, most of it in enterprise
-environments: data migrations at telecommunications scale, database-heavy
-services, and the delivery and monitoring work that keeps them running.
+I am a software engineer focused on **Cloud Native infrastructure, AI model
+serving, and DevSecOps**. Building software professionally since 2012, I spent
+most of my career on enterprise backend and data-migration systems at
+telecommunications scale (including customer data migration for Telkomsel,
+Indonesia's largest mobile operator), and now focus on the platforms,
+observability, and inference tooling that run modern AI workloads.
 
-Day to day I work in Go, TypeScript and Python on PostgreSQL. At
-[Qansa Solusi Indonesia](https://www.qansa.id) I build systems for clients and
-maintain our open-source tooling. The rest of my time goes to developer tools
-that remove a measurable cost, which is how
-[agentdiet](https://github.com/qansaid/agentdiet) started.
+Day to day I work in **Go, Python, and TypeScript** on Linux, Docker,
+Kubernetes, and PostgreSQL. At [Qansa Solusi Indonesia](https://www.qansa.id) I
+build production systems and maintain our open-source tooling, including
+[agentdiet](https://github.com/qansaid/agentdiet).
 
 [Email](mailto:indra@qansa.id) |
 [LinkedIn](https://www.linkedin.com/in/prascli/) |
@@ -27,36 +28,39 @@ that remove a measurable cost, which is how
 
 ---
 
-## Engineering profile
+## Engineering focus
 
-- **Enterprise backend.** Service and data layers for systems where a wrong
-  number matters, including customer data migration work for Telkomsel, one of
-  Indonesia's largest telecommunications operators.
-- **Databases and data movement.** PostgreSQL schema design, migrations,
-  reconciliation, and the batch jobs around them.
-- **Platform and delivery.** Containerised deployment with Docker and Compose,
-  NGINX routing and caching, GitHub Actions pipelines, and release automation.
-- **Observability.** Metrics, logs and alerting with Prometheus, Loki, Promtail
-  and Grafana, including broker health checks that alert when a Kafka cluster
-  degrades.
-- **Open source.** Maintaining [qansaid](https://github.com/qansaid), where
-  agentdiet and Qansa's tooling live, plus merged fixes to third-party projects
-  listed below.
+- **Cloud Native & Platform Engineering.** Container orchestration,
+  observability, and declarative infrastructure across Kubernetes,
+  OpenTelemetry, Prometheus, Grafana, and Terraform.
+- **AI Infrastructure & Inference.** Model serving, CPU/GPU inference,
+  memory optimization, and API compatibility (with upstream contributions to
+  [NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/401) and
+  [openkruise/agents](https://github.com/openkruise/agents/pull/1301)),
+  alongside AI agent context optimization in
+  [agentdiet](https://github.com/qansaid/agentdiet).
+- **Enterprise Backend & Data Systems.** High-integrity services and migrations
+  in Go, Python, TypeScript, and PostgreSQL where correctness and
+  reconciliation matter.
+- **Observability & DevSecOps.** Metrics, logs, and alerting with Prometheus,
+  Loki, Promtail, and Grafana; security scanning, CI/CD checks, and runtime
+  hardening.
 
 ---
 
 ## Expertise
 
-**Core.** Go, TypeScript and Node.js, Python, SQL and PostgreSQL, Bash.
+**Languages.** Go, Python, TypeScript and Node.js, SQL (PostgreSQL), Bash.
 
-**Platform and operations.** Docker and Compose, NGINX, GitHub Actions, Linux,
-Git, Kafka with TLS and SASL-SCRAM, Prometheus, Loki, Grafana.
+**Cloud Native & Observability.** Docker and Compose, Kubernetes,
+OpenTelemetry, Prometheus, Grafana, Loki, NGINX, GitHub Actions, Linux.
+
+**AI Infrastructure & Security.** Model serving and inference benchmarking
+(vLLM, llama.cpp), AI agent tooling, Kafka with TLS and SASL-SCRAM, static
+analysis and CI security checks.
 
 **Working knowledge.** Java and Spring Boot, from reviewed and tested changes
-to a Spring Boot ERP codebase (pull requests in review upstream).
-
-**Currently exploring.** Kubernetes, infrastructure as code, distributed
-systems patterns, and tooling for AI coding agents.
+to a Spring Boot ERP codebase.
 
 ---
 
@@ -135,11 +139,10 @@ Node.js, Express, TypeScript.
 
 ## Open source contributions
 
-Merged pull requests into repositories I do not own.
-
-Most of the merged work so far is in an open-source bug-bounty toolkit: fixes to
-its installer, its HackerOne MCP integration and its documentation, each one made
-after reproducing the failure.
+Merged pull requests into repositories I do not own, including upstream work in
+[NVIDIA/cudaq-pulse](https://github.com/NVIDIA/cudaq-pulse/pull/401) and
+[openkruise/agents](https://github.com/openkruise/agents/pull/1301) (Alibaba),
+alongside fixes across cloud-native, AI tooling, and developer infrastructure.
 
 <!-- CONTRIBUTIONS:START -->
 - **[draarivpatel-ui/prepdraw](https://github.com/draarivpatel-ui/prepdraw)**: 1 merged pull request, latest 2026-12-24
@@ -184,11 +187,13 @@ belongs to the maintainer, so it does not appear in the generated list.
 
 ## Current focus
 
-- Kubernetes and infrastructure as code, moving from Compose-based deployment
-  toward declarative platforms.
-- Tooling for AI coding agents, starting with context cost in agentdiet.
-- Observability at the level of individual services, not only host metrics.
-- Distributed systems patterns, currently consistent hashing and cache routing.
+- **Cloud Native & Platform Engineering (50%).** Deepening upstream work around
+  Kubernetes, OpenTelemetry, and cloud-native observability.
+- **AI Infrastructure (35%).** Model serving, CPU/GPU inference benchmarking,
+  and distributed serving ecosystems (vLLM, llama.cpp), building on earlier
+  contributions to NVIDIA and OpenKruise.
+- **Cybersecurity & DevSecOps (15%).** Vulnerability scanning, detection rules,
+  and CI/CD security checks.
 
 ---
 
@@ -225,4 +230,4 @@ _Refreshed 2026-12-24 from the GitHub API._
 - Company: [Qansa Solusi Indonesia](https://www.qansa.id)
 - Product: [agentdiet.qansa.web.id](https://agentdiet.qansa.web.id)
 
-Open to remote backend and platform engineering work.
+Open to senior backend, AI infrastructure, and cloud-native platform engineering roles.
