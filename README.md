@@ -112,9 +112,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 26 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 49 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 45 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 27 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 50 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 46 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -145,6 +145,8 @@ Merged pull requests into repositories I do not own, including upstream work in
 alongside fixes across cloud-native, AI tooling, and developer infrastructure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[mrwogu/promptscript](https://github.com/mrwogu/promptscript)**: 1 merged pull request, latest 2026-12-26
+  - fix(cli): skip non-semver syntax versions during validate --fix ([#930](https://github.com/mrwogu/promptscript/pull/930), merged 2026-12-26)
 - **[DresdenGman/QuietFrame](https://github.com/DresdenGman/QuietFrame)**: 1 merged pull request, latest 2026-12-25
   - fix(live): honor --max-frames for synthetic frames and reject invalid limits ([#87](https://github.com/DresdenGman/QuietFrame/pull/87), merged 2026-12-25)
 - **[AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)**: 1 merged pull request, latest 2026-12-24
@@ -159,8 +161,6 @@ alongside fixes across cloud-native, AI tooling, and developer infrastructure.
   - Use singular wording when one complete record remains ([#26](https://github.com/draarivpatel-ui/leadline/pull/26), merged 2026-12-24)
 - **[draarivpatel-ui/prepdraw](https://github.com/draarivpatel-ui/prepdraw)**: 1 merged pull request, latest 2026-12-24
   - fix(copy): use singular second for a one-second grace period ([#36](https://github.com/draarivpatel-ui/prepdraw/pull/36), merged 2026-12-24)
-- **[AnjalLLL/voxwire](https://github.com/AnjalLLL/voxwire)**: 1 merged pull request, latest 2026-12-23
-  - fix(api): reject non-positive limit and days query parameters ([#69](https://github.com/AnjalLLL/voxwire/pull/69), merged 2026-12-23)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -202,14 +202,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,052 |
-| Commits, last 12 months | 432 |
-| Pull requests opened, last 12 months | 288 |
+| Contributions, last 12 months | 1,058 |
+| Commits, last 12 months | 433 |
+| Pull requests opened, last 12 months | 289 |
 | Private contributions, last 12 months | 208 |
-| Merged pull requests authored, all time | 199 in 92 repositories |
-| Merged upstream, all time | 111 in 83 repositories |
+| Merged pull requests authored, all time | 200 in 93 repositories |
+| Merged upstream, all time | 112 in 84 repositories |
 
-_Refreshed 2026-12-25 from the GitHub API._
+_Refreshed 2026-12-26 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
