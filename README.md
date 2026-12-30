@@ -112,9 +112,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 30 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 53 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 49 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 31 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 54 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 50 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -145,22 +145,20 @@ Merged pull requests into repositories I do not own, including upstream work in
 alongside fixes across cloud-native, AI tooling, and developer infrastructure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[dharmeshgurnani/codeotter](https://github.com/dharmeshgurnani/codeotter)**: 3 merged pull requests, latest 2026-12-30
+  - fix(repo-settings): surface guide read errors (#432) ([#495](https://github.com/dharmeshgurnani/codeotter/pull/495), merged 2026-12-30)
+  - fix(models): surface failed local runtime installs (#432) ([#494](https://github.com/dharmeshgurnani/codeotter/pull/494), merged 2026-12-29)
+  - fix(login): surface PocketBase auth-methods errors (#432) ([#491](https://github.com/dharmeshgurnani/codeotter/pull/491), merged 2026-12-29)
+- **[agentrail-co/software-factory](https://github.com/agentrail-co/software-factory)**: 1 merged pull request, latest 2026-12-30
+  - fix(verifier): distinguish exit code from output in command gate fingerprint ([#512](https://github.com/agentrail-co/software-factory/pull/512), merged 2026-12-30)
+- **[totec448-spec/chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids)**: 1 merged pull request, latest 2026-12-29
+  - fix(model-catalog): name version rows skipped during discovery ([#2639](https://github.com/totec448-spec/chat-on-steroids/pull/2639), merged 2026-12-29)
 - **[mrwogu/promptscript](https://github.com/mrwogu/promptscript)**: 1 merged pull request, latest 2026-12-26
   - fix(cli): skip non-semver syntax versions during validate --fix ([#930](https://github.com/mrwogu/promptscript/pull/930), merged 2026-12-26)
 - **[DresdenGman/QuietFrame](https://github.com/DresdenGman/QuietFrame)**: 1 merged pull request, latest 2026-12-25
   - fix(live): honor --max-frames for synthetic frames and reject invalid limits ([#87](https://github.com/DresdenGman/QuietFrame/pull/87), merged 2026-12-25)
 - **[AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)**: 1 merged pull request, latest 2026-12-24
   - fix(wire): report mid-stream Gemini errors instead of completing normally ([#93](https://github.com/AryanPatelx/free-model-aggregator/pull/93), merged 2026-12-24)
-- **[nazarli-shabnam/clevis](https://github.com/nazarli-shabnam/clevis)**: 1 merged pull request, latest 2026-12-24
-  - docs: update Next.js version references to 16 ([#2397](https://github.com/nazarli-shabnam/clevis/pull/2397), merged 2026-12-24)
-- **[Under-Research-Labs/SNAGLINE](https://github.com/Under-Research-Labs/SNAGLINE)**: 1 merged pull request, latest 2026-12-24
-  - fix(events): validate optional string fields on StepEvent (#1189) ([#1213](https://github.com/Under-Research-Labs/SNAGLINE/pull/1213), merged 2026-12-24)
-- **[clean09/playlist-mixer-spotify](https://github.com/clean09/playlist-mixer-spotify)**: 1 merged pull request, latest 2026-12-24
-  - fix(viz): match lyric keywords on whole words and long prefixes ([#18](https://github.com/clean09/playlist-mixer-spotify/pull/18), merged 2026-12-24)
-- **[draarivpatel-ui/leadline](https://github.com/draarivpatel-ui/leadline)**: 1 merged pull request, latest 2026-12-24
-  - Use singular wording when one complete record remains ([#26](https://github.com/draarivpatel-ui/leadline/pull/26), merged 2026-12-24)
-- **[draarivpatel-ui/prepdraw](https://github.com/draarivpatel-ui/prepdraw)**: 1 merged pull request, latest 2026-12-24
-  - fix(copy): use singular second for a one-second grace period ([#36](https://github.com/draarivpatel-ui/prepdraw/pull/36), merged 2026-12-24)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -202,14 +200,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,059 |
-| Commits, last 12 months | 433 |
-| Pull requests opened, last 12 months | 290 |
+| Contributions, last 12 months | 1,074 |
+| Commits, last 12 months | 445 |
+| Pull requests opened, last 12 months | 293 |
 | Private contributions, last 12 months | 208 |
 | Merged pull requests authored, all time | 200 in 93 repositories |
-| Merged upstream, all time | 112 in 84 repositories |
+| Merged upstream, all time | 117 in 85 repositories |
 
-_Refreshed 2026-12-29 from the GitHub API._
+_Refreshed 2026-12-30 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
