@@ -112,9 +112,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 31 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 54 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 50 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 32 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 55 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 51 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -200,14 +200,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,074 |
+| Contributions, last 12 months | 1,077 |
 | Commits, last 12 months | 445 |
-| Pull requests opened, last 12 months | 293 |
+| Pull requests opened, last 12 months | 296 |
 | Private contributions, last 12 months | 208 |
 | Merged pull requests authored, all time | 200 in 93 repositories |
 | Merged upstream, all time | 117 in 85 repositories |
 
-_Refreshed 2026-12-30 from the GitHub API._
+_Refreshed 2026-12-31 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
