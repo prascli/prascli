@@ -112,9 +112,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 32 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 55 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 51 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 33 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 56 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 52 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -145,6 +145,8 @@ Merged pull requests into repositories I do not own, including upstream work in
 alongside fixes across cloud-native, AI tooling, and developer infrastructure.
 
 <!-- CONTRIBUTIONS:START -->
+- **[hackutd/jury](https://github.com/hackutd/jury)**: 1 merged pull request, latest 2026-12-31
+  - fix(admin): disable reassign judge groups when groups are off ([#361](https://github.com/hackutd/jury/pull/361), merged 2026-12-31)
 - **[dharmeshgurnani/codeotter](https://github.com/dharmeshgurnani/codeotter)**: 3 merged pull requests, latest 2026-12-30
   - fix(repo-settings): surface guide read errors (#432) ([#495](https://github.com/dharmeshgurnani/codeotter/pull/495), merged 2026-12-30)
   - fix(models): surface failed local runtime installs (#432) ([#494](https://github.com/dharmeshgurnani/codeotter/pull/494), merged 2026-12-29)
@@ -157,8 +159,6 @@ alongside fixes across cloud-native, AI tooling, and developer infrastructure.
   - fix(cli): skip non-semver syntax versions during validate --fix ([#930](https://github.com/mrwogu/promptscript/pull/930), merged 2026-12-26)
 - **[DresdenGman/QuietFrame](https://github.com/DresdenGman/QuietFrame)**: 1 merged pull request, latest 2026-12-25
   - fix(live): honor --max-frames for synthetic frames and reject invalid limits ([#87](https://github.com/DresdenGman/QuietFrame/pull/87), merged 2026-12-25)
-- **[AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)**: 1 merged pull request, latest 2026-12-24
-  - fix(wire): report mid-stream Gemini errors instead of completing normally ([#93](https://github.com/AryanPatelx/free-model-aggregator/pull/93), merged 2026-12-24)
 <!-- CONTRIBUTIONS:END -->
 
 Also credited: [garrytan/gstack#4085](https://github.com/garrytan/gstack/pull/4085),
@@ -200,14 +200,14 @@ belongs to the maintainer, so it does not appear in the generated list.
 <!-- STATS:START -->
 | Metric | Value |
 | --- | --- |
-| Contributions, last 12 months | 1,077 |
-| Commits, last 12 months | 445 |
+| Contributions, last 12 months | 1,078 |
+| Commits, last 12 months | 446 |
 | Pull requests opened, last 12 months | 296 |
 | Private contributions, last 12 months | 208 |
-| Merged pull requests authored, all time | 200 in 93 repositories |
-| Merged upstream, all time | 117 in 85 repositories |
+| Merged pull requests authored, all time | 200 in 94 repositories |
+| Merged upstream, all time | 118 in 86 repositories |
 
-_Refreshed 2026-12-31 from the GitHub API._
+_Refreshed 2027-01-01 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
