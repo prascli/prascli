@@ -112,9 +112,9 @@ Facts about each flagship repository, refreshed from the GitHub API.
 <!-- PROJECTS:START -->
 | Project | Release | Commit | License |
 | --- | --- | --- | --- |
-| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 33 days ago | MIT |
-| [gha-bill](https://github.com/prascli/gha-bill) | none | 56 days ago | MIT |
-| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 52 days ago | MIT |
+| [agentdiet](https://github.com/qansaid/agentdiet) | v0.1.8 | 34 days ago | MIT |
+| [gha-bill](https://github.com/prascli/gha-bill) | none | 57 days ago | MIT |
+| [consistency-nginx](https://github.com/prascli/consistency-nginx) | none | 53 days ago | MIT |
 <!-- PROJECTS:END -->
 
 ---
@@ -207,7 +207,7 @@ belongs to the maintainer, so it does not appear in the generated list.
 | Merged pull requests authored, all time | 200 in 94 repositories |
 | Merged upstream, all time | 118 in 86 repositories |
 
-_Refreshed 2027-01-01 from the GitHub API._
+_Refreshed 2027-01-02 from the GitHub API._
 <!-- STATS:END -->
 
 <a href="https://github.com/prascli">
